@@ -1,0 +1,74 @@
+.movie-card {
+    background-color: #1a1a2e;
+    color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.movie-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Movie Poster */
+.movie-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Movie Information */
+.movie-info {
+    padding: 16px;
+}
+
+.movie-info h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 12px;
+    color: #fff;
+}
+
+/* Year, Genre & Rating */
+.movie-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    color: #e94560;
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+.movie-info p {
+    color: #aaa;
+    line-height: 1.6;
+    font-size: 14px;
+    margin: 0 0 15px;
+
+    display: -webkit-box;
+    /* -webkit-line-clamp: 2px; */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Details Button */
+.details-btn {
+    display: inline-block;
+    padding: 10px 16px;
+    background-color: #e94560;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.details-btn:hover {
+    background-color: #c72c48;
+}

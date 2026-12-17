@@ -1,0 +1,132 @@
+.home {
+    background-color: #11111f;
+    min-height: 100vh;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+        linear-gradient(90deg,
+            rgba(17, 17, 31, 1) 0%,
+            rgba(17, 17, 31, 0.9) 50%,
+            rgba(17, 17, 31, 0.4) 100%),
+        url("https://image.tmdb.org/t/p/original/8bcoRX3hQRH9tBrX4tM7R8J7gq8.jpg") center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-subtitle,
+.section-subtitle {
+    color: #e94560;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #e94560;
+    display: block;
+}
+
+.hero p {
+    color: #ccc;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background-color: #e94560;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #c72c48;
+    transform: translateY(-3px);
+}
+
+/* Featured Section */
+.featured {
+    padding: 60px 8%;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    gap: 20px;
+}
+
+.section-header h2 {
+    color: white;
+    font-size: 32px;
+    margin-top: 10px;
+}
+
+.view-all {
+    color: #e94560;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.featured-movies {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .featured-movies {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        min-height: 450px;
+        padding: 40px 6%;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .featured {
+        padding: 40px 6%;
+    }
+
+    .featured-movies {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .section-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .section-header h2 {
+        font-size: 26px;
+    }
+}

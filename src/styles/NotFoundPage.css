@@ -1,0 +1,40 @@
+.not-found {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.not-found h1 {
+    font-size: 120px;
+    color: #e94560;
+    margin: 0;
+}
+
+.not-found h2 {
+    font-size: 30px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.not-found p {
+    color: #aaa;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.back-home {
+    background-color: #e94560;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    background-color: #c72c48;
+}

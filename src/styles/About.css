@@ -1,0 +1,144 @@
+.about-page {
+    background-color: #11111f;
+    color: white;
+    min-height: 100vh;
+    padding: 50px 8%;
+}
+
+/* Hero Section */
+.about-hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about-label {
+    color: #e94560;
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.about-hero h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.about-hero h1 span {
+    color: #e94560;
+}
+
+.about-hero p {
+    color: #aaa;
+    font-size: 17px;
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* About Content */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 50px 0 80px;
+}
+
+.about-text,
+.about-image {
+    flex: 1;
+}
+
+.about-text h2,
+.about-features h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #aaa;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Features */
+.about-features {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.feature-card {
+    background-color: #1a1a2e;
+    padding: 30px 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    background-color: #22223a;
+}
+
+.feature-card span {
+    font-size: 35px;
+}
+
+.feature-card h3 {
+    margin: 15px 0;
+    font-size: 19px;
+}
+
+.feature-card p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Bottom Section */
+.about-footer {
+    text-align: center;
+    background-color: #1a1a2e;
+    padding: 40px 20px;
+    border-radius: 12px;
+}
+
+.about-footer h2 {
+    color: #e94560;
+    margin-bottom: 12px;
+}
+
+.about-footer p {
+    color: #aaa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero h1 {
+        font-size: 30px;
+    }
+
+    .about-page {
+        padding: 30px 5%;
+    }
+}

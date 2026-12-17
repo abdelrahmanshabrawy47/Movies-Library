@@ -49,3 +49,28 @@
         font-size: 28px;
     }
 }
+
+.search-input {
+    width: 100%;
+    max-width: 420px;
+    margin: 25px auto 0;
+    display: block;
+    padding: 12px 18px;
+    border: 1px solid #2a2a45;
+    border-radius: 8px;
+    background-color: #1b1b2f;
+    color: #fff;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-input:focus {
+    border-color: #e94560;
+}
+
+.no-results {
+    text-align: center;
+    color: #aaa;
+    font-size: 18px;
+    padding: 60px 0;
+}

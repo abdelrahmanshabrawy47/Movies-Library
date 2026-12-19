@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect,useState } from "react";
 import Card from "../components/Card";
 import Movies from "../data/Movies";
 import "../styles/MoviesPage.css";
@@ -9,6 +9,10 @@ function MoviesPage() {
     const filteredMovies = Movies.filter((item) =>
         item.title.toLowerCase().includes(search.trim().toLowerCase())
     );
+
+    useEffect(()=>{
+        document.title = search === "" ? "Movies" : `Searching For ${search}`
+    },[search])
 
     return (
         <section className="movies-page">

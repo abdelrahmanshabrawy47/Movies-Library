@@ -1,8 +1,8 @@
 
 import { useParams, Link } from "react-router-dom";
 import Movies from "../data/Movies";
-// import "../Styles/MovieDetails.css";
 import '../styles/MovieDetails.css'
+
 
 function MovieDetails() {
     const { id } = useParams();
@@ -17,6 +17,12 @@ function MovieDetails() {
             </div>
         );
     }
+
+    const movieIndex = Movies.findIndex((item) => item.id === Number(id));
+
+    const prevCourse = Movies[movieIndex - 1];
+    const nextCourse = Movies[movieIndex + 1];
+
 
     return (
         <section className="movie-details-page">
@@ -42,6 +48,26 @@ function MovieDetails() {
                     ← Back to Movies
                 </Link>
             </div>
+            {
+                prevCourse ? (
+                    <Link className="back-btn" to={`/movies/${prevCourse.id}`}>
+                        Previous Course: {prevCourse.title}
+                        </Link>
+                ): (
+                    <span>No Previous Course</span>
+                )            
+                }
+
+
+            {
+                nextCourse ? (
+                    <Link className="back-btn" to={`/movies/${nextCourse.id}`}>
+                        Previous Course: {nextCourse.title}
+                    </Link>
+                ) : (
+                        <span>No nextCourse Course</span>
+                )
+            }
 
         </section>
     );

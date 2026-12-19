@@ -13,6 +13,7 @@ import Home from './pages/Home'
 import MovieDetails from './pages/MovieDetails'
 import About from './pages/About'
 import Login from './pages/Login'
+import Users from './pages/Users'
 function App() {
 
 
@@ -25,6 +26,7 @@ function App() {
           <Route path='/movies' element={<MoviesPage />} />
           <Route path='/about' element={<About />} />
           <Route path='/movies/:id' element={<MovieDetails />} />
+          <Route path='/users' element={<Users />} />
         </Route>
         <Route element={<SimpleLayout />}>
           <Route path='/login' element={<Login />}/>

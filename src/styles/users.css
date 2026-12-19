@@ -1,0 +1,132 @@
+/* =========================
+   Users Page
+========================= */
+
+.users-page {
+    min-height: 100vh;
+    padding: 60px 8%;
+    background: linear-gradient(135deg, #11111f, #1a1a2e);
+    color: white;
+}
+
+.users-page h1 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 45px;
+    color: #fff;
+    position: relative;
+}
+
+.users-page h1::after {
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: #e94560;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+/* Users Grid */
+
+.users-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+/* User Card */
+
+.user-card {
+    background: #202036;
+    padding: 30px 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    transition: all 0.3s ease;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.user-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: #e94560;
+}
+
+.user-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(233, 69, 96, 0.15);
+    border-color: #e94560;
+}
+
+/* User Avatar */
+
+.user-avatar {
+    width: 75px;
+    height: 75px;
+    background: linear-gradient(135deg, #e94560, #c72c48);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+/* User Information */
+
+.user-card h2 {
+    font-size: 23px;
+    margin-bottom: 18px;
+    color: #fff;
+}
+
+.user-card p {
+    font-size: 15px;
+    color: #aaa;
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+.user-card p span {
+    color: #e94560;
+    font-weight: 600;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .users-page {
+        padding: 40px 5%;
+    }
+
+    .users-page h1 {
+        font-size: 32px;
+    }
+
+    .users-container {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .users-page h1 {
+        font-size: 28px;
+    }
+
+    .users-container {
+        grid-template-columns: 1fr;
+    }
+
+    .user-card {
+        padding: 25px 20px;
+    }
+}

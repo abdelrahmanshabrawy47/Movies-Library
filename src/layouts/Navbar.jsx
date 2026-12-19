@@ -27,10 +27,17 @@ function Navbar() {
                 </li>
 
                 <li>
+                    <NavLink to="/users" end>
+                        Users
+                    </NavLink>
+                </li>
+
+                <li>
                     <NavLink to="/login">
                         Login
                     </NavLink>
                 </li>
+                
             </ul>
         </nav>
     );

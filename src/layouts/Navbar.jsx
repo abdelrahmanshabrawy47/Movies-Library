@@ -37,6 +37,12 @@ function Navbar() {
                         Login
                     </NavLink>
                 </li>
+
+                <li>
+                    <NavLink to="/products">
+                        Products
+                    </NavLink>
+                </li>
                 
             </ul>
         </nav>

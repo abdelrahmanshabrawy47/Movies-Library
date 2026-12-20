@@ -14,6 +14,7 @@ import MovieDetails from './pages/MovieDetails'
 import About from './pages/About'
 import Login from './pages/Login'
 import Users from './pages/Users'
+import Product from './pages/Product'
 function App() {
 
 
@@ -27,6 +28,7 @@ function App() {
           <Route path='/about' element={<About />} />
           <Route path='/movies/:id' element={<MovieDetails />} />
           <Route path='/users' element={<Users />} />
+          <Route path='/products' element={<Product/>} />
         </Route>
         <Route element={<SimpleLayout />}>
           <Route path='/login' element={<Login />}/>
